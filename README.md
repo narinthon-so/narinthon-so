@@ -1,41 +1,23 @@
-# Hi, I'm Narinthon 👋
+# Hi, I'm Narinthon
 
-**Backend / Full-Stack Engineer** · Bangkok, Thailand
+Software engineer in Bangkok, Thailand, with about five years in fintech, e-commerce, telecom and IoT. I go deepest on backend services, and I also work across front end, AI orchestration and tools, cloud and embedded systems.
 
-~5 years building production backend services and full-stack features across **fintech, AI/LLM web apps, e-commerce, telecom, and IoT**. Currently at NEVERSITUP, delivering features across a ~25-service NestJS/Next.js fintech platform — and integrating LLMs (GPT, Claude) with RAG and agentic frameworks into production apps.
+## Depth: backend
 
-🔭 Backend-focused: Node.js / NestJS · PostgreSQL · AWS ECS · Terraform · clean-code & SOLID
-🤖 LLM / agentic AI: GPT & Claude via OpenRouter · RAG (ChromaDB) · CrewAI multi-agent · Claude Code skill/agent building
-📫 work.narinthon.so@gmail.com · [LinkedIn](https://www.linkedin.com/in/narinthon-sonchaiyaphum-678059179)
+Most of my work is backend: Node.js and NestJS microservices on PostgreSQL, with Prisma, TypeORM or Sequelize. I design the APIs and data models, write Jest unit and e2e tests (80%+ coverage on critical paths), and connect to outside systems over REST, SOAP, OAuth 2.0/OIDC, RabbitMQ and MQTT. That work includes a fintech platform of about 25 services, 20+ hotel and travel partner integrations, 100+ e-commerce APIs, and telecom billing code in PL/SQL and C/C++.
 
----
+## Breadth
 
-### 🛠️ Tech
+- Front end: Next.js and React, including a partner onboarding portal with SSO login, KYC and e-signature.
+- AI orchestration: I build LLM features into products with GPT and Claude through OpenRouter, RAG over ChromaDB and prompt engineering. With CrewAI I built the backend of a multi-agent platform where agents act as a software team (analyst, backend, frontend, QA) and turn a spec into runnable code. On large tickets I split the work between Claude Code and Codex agents and review what they produce before it ships. I start and watch those agents through Paseo, an open-source agent daemon on my own machine, which also runs scheduled agent jobs such as a weekly cleanup of merged git worktrees.
+- AI tools: Claude Code, OpenAI Codex, Cursor and n8n. I write my own Claude Code skills and subagents; one turned a day of Pipedrive sandbox setup into a few minutes.
+- Cloud and DevOps: AWS (ECS, EC2, S3, ECR, SQS, CloudWatch), Docker, Kubernetes, Terraform, and tag-based releases through GitHub Actions.
+- IoT and embedded: C/C++ firmware on Arduino and ESP32, and Thingsboard dashboards for 500+ sensors over MQTT.
+- Other languages: Python, C#, Go, Shell.
 
-**Languages** — TypeScript · JavaScript · Python · C/C++ · C# · PL/SQL · Shell
-**Backend & Web** — Node.js · NestJS · Express · Flask · Next.js · React · Microservices · Socket.io
-**AI / LLM** — LLM integration & orchestration · RAG · CrewAI · ChromaDB · Prompt Engineering · n8n
-**Data** — PostgreSQL · MySQL · Oracle · Redis · Prisma · TypeORM · Sequelize
-**Cloud & DevOps** — AWS (ECS/EC2/S3/SQS/CloudWatch) · Docker · Kubernetes · Terraform · GitHub Actions · CI/CD
-**Testing & APIs** — Jest · unit/integration/e2e · REST · OpenAPI/Swagger · Postman
+## Public projects
 
----
+- [thailand-data-mcp](https://github.com/narinthon-so/thailand-data-mcp): an MCP server for Thai data, with DBD company registry lookup, Thai address normalization, holidays and VAT/WHT reference.
+- [clipsave](https://github.com/narinthon-so/clipsave): saves the clipboard image as a PNG from the file manager's right-click menu, on Windows, Linux and macOS.
 
-### 🚀 Selected work
-
-- **Contract e-signing lifecycle** (juzmatch fintech) — end-to-end OMS + deal-service + Codium flow; cut contract turnaround from days to minutes across 200+ contracts/month.
-- **Referral → CRM pipeline** — referral form → backend → Pipedrive deal creation.
-- **AWS ECS delivery** — tag-based GitHub Actions DEV/QA pipelines; service config as Terraform IaC (PR-reviewed).
-- **Agentic-AI platform** — AI agents role-play a full software team (analyst/backend/frontend/QA) turning specs into runnable code. NestJS + Prisma + CrewAI.
-- **MTP e-commerce** — 100+ NestJS microservice APIs (Omise payments, orders, carts, back office), live at [mtpgold.co.th](https://mtpgold.co.th).
-- **cv-tools** — Claude Code skills + a Markdown→docx→pdf resume pipeline (this kind of AI-tooling work).
-
-> Most production code above is in private/client repos — happy to walk through architecture on request.
-
----
-
-### 📜 Certifications
-
-crewAI Multi-Agent Systems (DeepLearning.AI ×2) · Claude 101 (Anthropic) · NestJS Complete Guide · SOLID & Clean Code (Udemy) · Back End Development & APIs, Relational Database (freeCodeCamp)
-
-🎓 B.Eng. Computer Engineering — RMUTI Khon Kaen · GPA 3.52/4.0
+Reach me at work.narinthon.so@gmail.com or on [LinkedIn](https://www.linkedin.com/in/narinthon-sonchaiyaphum-678059179).
