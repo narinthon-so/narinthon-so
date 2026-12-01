@@ -17,7 +17,9 @@ Most of my work is backend: Node.js and NestJS microservices on PostgreSQL, with
 
 ## Public projects
 
+- [thai-pii-guard](https://github.com/narinthon-so/thai-pii-guard): an OpenAI-compatible TypeScript LLM proxy (Fastify 5) with deterministic Thai/EN PII reversible masking (Thai ID Mod-11, laser code, phone, context-gated bank account, email), model fallback, zero-PII telemetry, and an 85-case CI evaluation gate.
 - [thailand-data-mcp](https://github.com/narinthon-so/thailand-data-mcp): an MCP server for Thai data, with DBD company registry lookup, Thai address normalization, holidays and VAT/WHT reference.
+- [fleetboard](https://github.com/narinthon-so/fleetboard): a shared task board CLI for coordinating multiple coding agents (Claude Code, Codex, Antigravity) across repositories.
 - [clipsave](https://github.com/narinthon-so/clipsave): saves the clipboard image as a PNG from the file manager's right-click menu, on Windows, Linux and macOS.
 
 Reach me at work.narinthon.so@gmail.com or on [LinkedIn](https://www.linkedin.com/in/narinthon-sonchaiyaphum-678059179).
